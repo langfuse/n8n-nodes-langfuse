@@ -55,7 +55,7 @@ export class Langfuse implements INodeType {
 						routing: {
 							request: {
 								method: 'GET',
-								url: '=/api/public/v2/prompts/{{$parameter["promptName"]}}',
+								url: '=/api/public/v2/prompts/{{encodeURIComponent($parameter["promptName"])}}',
 							},
 						},
 					},
